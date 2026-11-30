@@ -4,7 +4,7 @@ A responsive QR code component built with HTML and Sass, based on the original F
 
 ## Live Demo
 
-[View Live Demo](YOUR_LIVE_DEMO_URL)
+[View Live Demo](https://kavineksith.github.io/frontend-mentor-qr-code-component-challenge/)
 
 ## Overview
 
